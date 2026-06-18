@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "nRonaldinho",
+  "version": "1.0",
+  "description": "Troca todas as PNGs de um site por imagens do Ronaldinho.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["scripts/content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
